@@ -1,6 +1,6 @@
 {
   "name": "@emailcheck/free-email-providers",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": false,
   "description": "A list of free email providers in JSON format",
   "keywords": [
@@ -14,5 +14,19 @@
   },
   "license": "MIT",
   "author": "EMAIL-CHECK.APP <support@email-check.app> (https://email-check.app)",
-  "packageManager": "yarn@1.22.22"
+  "main": "free-email-providers.json",
+  "files": [
+    "free-email-providers.json"
+  ],
+  "exports": {
+    ".": "./free-email-providers.json",
+    "./free-email-providers.json": "./free-email-providers.json",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
 }
